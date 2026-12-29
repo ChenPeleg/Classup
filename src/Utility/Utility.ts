@@ -62,7 +62,7 @@ const util = {
     for (let i = 0; i < sumArray.length; i++) {
       const wrongs = sumArray[i].filter((el) => el === 'WRONG').length;
       const rights = sumArray[i].filter((el) => el === 'RIGHT').length;
-      const mistakeCount = wrongs < 2 ? ('q' + wrongs) as keyof MistakesObject : 'q23';
+      const mistakeCount = wrongs < 2 ? (('q' + wrongs) as keyof MistakesObject) : 'q23';
       mistakesObject[mistakeCount] += 1;
       numOfquestions += rights;
     }

@@ -1,6 +1,5 @@
-import React from "react";
-import { render } from "@testing-library/react";
-import ProgressNumbers from "./ProgressNumbers";
+import { render } from '@testing-library/react';
+import ProgressNumbers from './ProgressNumbers';
 
 const totalQuestions = 7;
 const mockQuestionCounter = {
@@ -10,8 +9,8 @@ const mockQuestionCounter = {
   infoQuestions: [2, 1],
 };
 
-describe("<ProgressNumbers>", () => {
-  it("renders correctly", () => {
+describe('<ProgressNumbers>', () => {
+  it('renders correctly', () => {
     const { container } = render(
       <ProgressNumbers
         qusetionCounter={mockQuestionCounter}
@@ -23,7 +22,7 @@ describe("<ProgressNumbers>", () => {
     expect(container).toBeTruthy();
   });
 
-  it("renders the proper number of progress numbers", () => {
+  it('renders the proper number of progress numbers', () => {
     const { container } = render(
       <ProgressNumbers
         qusetionCounter={mockQuestionCounter}

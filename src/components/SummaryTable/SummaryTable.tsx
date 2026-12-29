@@ -2,10 +2,7 @@ import styles from './SummaryTable.module.scss';
 import { SummaryData } from '../../types/questions';
 
 const preCenter = (small: number, big: number): number => {
-  if (small && big) {
-  } else return 0;
-  const double = Math.floor(100 * (small / big));
-  return double;
+  return big ? Math.floor(100 * (small / big)) : 0;
 };
 
 interface SummaryTableProps {
@@ -16,8 +13,8 @@ const SummaryTable = (props: SummaryTableProps) => {
   const { q0, q1, q23 } = props.summaryObject.mistakesObject;
   const total = props.summaryObject.numOfquestions;
   let p0 = preCenter(q0, total);
-  let p1 = preCenter(q1, total);
-  let p23 = preCenter(q23, total);
+  const p1 = preCenter(q1, total);
+  const p23 = preCenter(q23, total);
 
   // Ensure percentages add up to 100
   const sum = p0 + p1 + p23;
