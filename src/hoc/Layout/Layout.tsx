@@ -40,7 +40,9 @@ class Layout extends Component<LayoutProps, LayoutState> {
       <React.Fragment>
         <Navigation
           AllQuestions={
-            this.state.AllQuestions ? this.state.AllQuestions : { meta: { name: '...', id: '' }, questions: {} }
+            this.state.AllQuestions
+              ? this.state.AllQuestions
+              : { meta: { name: '...', id: '' }, questions: {} }
           }
           soundOn={this.state.soundOn}
           soundHandler={this.soundHandler}

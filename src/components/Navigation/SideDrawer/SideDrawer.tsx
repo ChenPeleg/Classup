@@ -26,7 +26,12 @@ const sideDrawer = (props: SideDrawerProps) => {
         </span>{' '}
         <br></br>
         <br></br>
-        Sound <SoundToggle soundHandler={props.soundHandler} soundOn={props.soundOn} InSideDrawer={true} />
+        Sound{' '}
+        <SoundToggle
+          soundHandler={props.soundHandler}
+          soundOn={props.soundOn}
+          InSideDrawer={true}
+        />
       </div>
     </header>
   );

@@ -60,13 +60,10 @@ const Question = (props: QuestionContainerProps) => {
     } else if (isCorrect) {
       if (props.soundOn) correctSound.play();
       setMarkInAnswer('RIGHT');
-      setTimeout(
-        () => {
-          props.answeringHandler('RIGHT');
-          resetQuestionState();
-        },
-        false ? 2 : timeAfterAnswer
-      );
+      setTimeout(() => {
+        props.answeringHandler('RIGHT');
+        resetQuestionState();
+      }, timeAfterAnswer);
     } else {
       if (props.soundOn) Wrongsound.play();
       setMarkInAnswer('WRONG');

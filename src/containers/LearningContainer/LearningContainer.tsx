@@ -99,9 +99,11 @@ class LearningContainer extends Component<LearningContainerProps, LearningContai
     document.addEventListener('keydown', (event) => {
       if (this.state.nextUnansweredQ > this.state.questionNumber) return;
       if (event.keyCode === 32) {
-        this.totalQ >= this.state.questionNumber
-          ? this.answeringHandler('RIGHT')
-          : this.resetGameHandler();
+        if (this.totalQ >= this.state.questionNumber) {
+          this.answeringHandler('RIGHT');
+        } else {
+          this.resetGameHandler();
+        }
       }
     });
   }
@@ -127,7 +129,10 @@ class LearningContainer extends Component<LearningContainerProps, LearningContai
               soundOn={this.props.soundOn}
             />
           ) : (
-            <SummaryContainer sumData={this.state.summaryArray} resetHandler={this.resetGameHandler} />
+            <SummaryContainer
+              sumData={this.state.summaryArray}
+              resetHandler={this.resetGameHandler}
+            />
           )}
         </AdvanceContext.Provider>
       </div>
