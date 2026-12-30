@@ -7,7 +7,7 @@
 | 1. Tooling | Done |
 | 2. File migration | Done, the 22 test files included. `src/registerServiceWorker.js` was never imported, so it was removed |
 | 3. Data layer types | Done (`src/types/questions.ts`) |
-| 4. CI/CD | Type check and lint in the test workflow: waiting for review in a separate pull request. No pre-commit hook (optional) |
+| 4. CI/CD | Done: the test workflow runs the type check and lint. No pre-commit hook (optional) |
 | 5. Strict cleanup | Done: no `any` or `@ts-ignore`, and `npm run lint` reports nothing |
 
 The section below describes the project as it was before the upgrade.
